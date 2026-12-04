@@ -1,0 +1,519 @@
+
+/* =====================================================
+   CERTIFICATION SECTION
+===================================================== */
+
+.certification-section {
+    width: 100%;
+    color: #302b40;
+}
+
+.certification-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.certification-heading h2 {
+    margin: 0;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.certification-heading p {
+    margin: 8px 0 0;
+    color: #858092;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.certification-heading > button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #7257c7;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 750;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+    white-space: nowrap;
+}
+
+.certification-heading > button:hover {
+    background: #6045b2;
+    transform: translateY(-2px);
+}
+
+/* =====================================================
+   FORM
+===================================================== */
+
+.certification-form {
+    margin-bottom: 35px;
+    padding: 32px;
+    border: 1px solid #ebe8f2;
+    border-radius: 17px;
+    background: #fff;
+    box-shadow: 0 8px 30px rgba(40, 30, 70, 0.04);
+}
+
+.certification-form-heading {
+    margin-bottom: 30px;
+}
+
+.certification-form-heading span {
+    color: #8c78c9;
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 2px;
+}
+
+.certification-form-heading h3 {
+    margin: 9px 0 5px;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -0.6px;
+}
+
+.certification-form-heading p {
+    margin: 0;
+    color: #858092;
+    font-size: 13px;
+}
+
+.certification-form-group {
+    margin-top: 27px;
+    padding-top: 25px;
+    border-top: 1px solid #f0edf5;
+}
+
+.certification-form-group h4 {
+    margin: 0 0 20px;
+    color: #8c78c9;
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 1.7px;
+}
+
+.certification-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.certification-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.certification-field.full-width {
+    grid-column: 1 / -1;
+    margin-bottom: 20px;
+}
+
+.certification-field label {
+    color: #484256;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.certification-field input,
+.certification-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #e9e5f0;
+    border-radius: 9px;
+    outline: none;
+    background: #fcfbfe;
+    color: #393448;
+    font-family: inherit;
+    font-size: 13px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.certification-field input:focus,
+.certification-field textarea:focus {
+    border-color: #927bd5;
+    box-shadow: 0 0 0 3px rgba(114, 87, 199, 0.09);
+}
+
+.certification-field textarea {
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.certification-field small {
+    color: #9691a1;
+    font-size: 11px;
+}
+
+.certification-checkbox {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    color: #625d70;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.certification-checkbox input {
+    width: 16px;
+    height: 16px;
+    accent-color: #7257c7;
+    cursor: pointer;
+}
+
+/* Form actions */
+
+.certification-form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+    padding-top: 23px;
+    border-top: 1px solid #f0edf5;
+}
+
+.certification-form-actions button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 750;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.certification-form-actions button:first-child {
+    background: #7257c7;
+    color: white;
+}
+
+.certification-form-actions button:first-child:hover {
+    background: #6045b2;
+}
+
+.certification-form-actions button:last-child {
+    background: #f2eff8;
+    color: #62577f;
+}
+
+.certification-form-actions button:last-child:hover {
+    background: #e9e4f3;
+}
+
+/* =====================================================
+   CERTIFICATION LIST
+===================================================== */
+
+.certification-list {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.certification-card {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 26px 28px;
+    border: 1px solid #ebe8f2;
+    border-radius: 15px;
+    background: #fff;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease,
+                transform 0.2s ease;
+}
+
+.certification-card:hover {
+    border-color: #d7ccef;
+    box-shadow: 0 10px 30px rgba(50, 35, 90, 0.055);
+    transform: translateY(-2px);
+}
+
+.certification-card-top {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.certification-card-icon {
+    width: 49px;
+    height: 49px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: #f0ebfa;
+    color: #7257c7;
+    font-size: 12px;
+    font-weight: 850;
+    letter-spacing: 1px;
+}
+
+.certification-card-title {
+    min-width: 0;
+}
+
+.certification-card-title h3 {
+    margin: 0;
+    color: #373145;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.certification-card-title h4 {
+    margin: 5px 0 0;
+    color: #857b9b;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.certification-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.certification-card-meta span {
+    padding: 7px 11px;
+    border-radius: 7px;
+    background: #f6f3fb;
+    color: #756b8a;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.certification-credential {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+}
+
+.certification-credential span {
+    color: #9991a7;
+    font-size: 9px;
+    font-weight: 850;
+    letter-spacing: 1px;
+}
+
+.certification-credential strong {
+    color: #554c68;
+    overflow-wrap: anywhere;
+}
+
+.certification-card-detail {
+    margin-top: 5px;
+}
+
+.certification-card-detail h5 {
+    margin: 0 0 12px;
+    color: #9991a7;
+    font-size: 9px;
+    font-weight: 850;
+    letter-spacing: 1.5px;
+}
+
+.certification-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.certification-tags span {
+    padding: 8px 12px;
+    border: 1px solid #eee9f6;
+    border-radius: 7px;
+    background: #fcfbfe;
+    color: #67588d;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.certification-card-description {
+    margin: 0;
+    color: #858092;
+    font-size: 12px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.certification-credential-link {
+    display: inline-flex;
+    align-self: flex-start;
+    color: #7257c7;
+    font-size: 12px;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.certification-credential-link:hover {
+    color: #50369e;
+    text-decoration: underline;
+}
+
+/* Card actions */
+
+.certification-card-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 17px;
+    border-top: 1px solid #f0edf5;
+}
+
+.certification-card-actions button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 7px;
+    background: #f1eef8;
+    color: #655587;
+    font-size: 11px;
+    font-weight: 750;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.certification-card-actions button:hover {
+    background: #e6dff4;
+}
+
+.certification-card-actions .certification-delete-button {
+    background: #fff0f0;
+    color: #c65e65;
+}
+
+.certification-card-actions .certification-delete-button:hover {
+    background: #ffe2e3;
+}
+
+/* Empty state */
+
+.certification-empty {
+    padding: 55px 25px;
+    border: 1px dashed #ded7eb;
+    border-radius: 15px;
+    background: #fcfbfe;
+    text-align: center;
+}
+
+.certification-empty-icon {
+    margin-bottom: 15px;
+    color: #927bd5;
+    font-size: 28px;
+}
+
+.certification-empty h3 {
+    margin: 0;
+    color: #454052;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.certification-empty p {
+    max-width: 420px;
+    margin: 10px auto 0;
+    color: #918b9d;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 650px) {
+    .certification-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .certification-form {
+        padding: 23px 18px;
+    }
+
+    .certification-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certification-field.full-width {
+        grid-column: auto;
+    }
+
+    .certification-card {
+        padding: 22px 18px;
+    }
+
+    .certification-card-title h3 {
+        font-size: 15px;
+    }
+
+    .certification-form-actions {
+        flex-wrap: wrap;
+    }
+}
+
+.certification-card-image {
+    width: 100%;
+    margin-bottom: 22px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #f5f3fa;
+}
+
+.certification-card-image img {
+    display: block;
+    width: 100%;
+    max-height: 320px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.public-certification-image {
+    position: relative;
+    display: flex;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font: inherit;
+    transition: background 0.3s ease;
+}
+
+.public-certification-image span {
+    position: absolute;
+    right: 28px;
+    bottom: 28px;
+    padding: 9px 15px;
+    border-radius: 30px;
+    background: rgba(25, 25, 30, 0.78);
+    color: #fff;
+    font-size: 12px;
+    opacity: 0;
+    transform: translateY(5px);
+    transition: all 0.25s ease;
+}
+
+.public-certification-image:hover span {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.public-certification-image img {
+    transition: transform 0.3s ease;
+}
+
+.public-certification-image:hover img {
+    transform: scale(1.025);
+}

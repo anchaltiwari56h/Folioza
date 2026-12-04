@@ -1,0 +1,324 @@
+
+/* =================================
+   FOLIOZA — GLASS NAVBAR
+================================= */
+
+.public-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    width: 100%;
+    padding: 12px 6%;
+    box-sizing: border-box;
+
+    background: rgba(255, 250, 255, 0.72);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.85);
+
+    backdrop-filter: blur(22px) saturate(150%);
+    -webkit-backdrop-filter: blur(22px) saturate(150%);
+
+    box-shadow: 0 8px 30px rgba(100, 70, 135, 0.06);
+}
+
+/* Main layout */
+
+.navbar-container {
+    width: 100%;
+    max-width: 1400px;
+    min-height: 58px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+/* Logo */
+
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.navbar-brand img {
+    display: block;
+    width: 160px;
+    max-height: 65px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Navigation links */
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.navbar-links a {
+    position: relative;
+    padding: 8px 0;
+
+    color: #685875;
+    font-size: 0.94rem;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.navbar-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+
+    width: 0;
+    height: 2px;
+    border-radius: 5px;
+
+    background: linear-gradient(90deg, #8970e9, #d17cdb);
+    transition: width 0.25s ease;
+}
+
+.navbar-links a:hover {
+    color: #9b6bce;
+}
+
+.navbar-links a:hover::after {
+    width: 100%;
+}
+
+/* Right-side actions */
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+/* Login link */
+
+.navbar-login {
+    padding: 11px 14px;
+
+    color: #705783;
+    font-size: 0.94rem;
+    font-weight: 650;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.navbar-login:hover {
+    color: #b16bd6;
+}
+
+/* Create portfolio button
+   Supports either class name */
+
+.navbar-signup,
+.navbar-create {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 12px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 13px;
+
+    color: #fff;
+    background: linear-gradient(115deg, #8971e9, #bd73da);
+
+    box-shadow:
+        0 6px 18px rgba(145, 104, 216, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+
+    font-size: 0.92rem;
+    font-weight: 650;
+    text-decoration: none;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.navbar-signup:hover,
+.navbar-create:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(145, 104, 216, 0.3);
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .public-navbar {
+        padding: 12px 4%;
+    }
+
+    .navbar-container {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .navbar-brand img {
+        width: 135px;
+    }
+
+    .navbar-links {
+        gap: 22px;
+    }
+}
+
+/* Mobile */
+/* HAMBURGER BUTTON */
+
+.navbar-menu-button {
+    display: none;
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+    border-radius: 11px;
+    background: rgba(255, 255, 255, 0.8);
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    transform: translateX(16px);
+}
+
+.navbar-menu-button span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    border-radius: 5px;
+    background: #7950a8;
+    transition: 0.3s ease;
+}
+
+.navbar-menu-button.active span:first-child {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.navbar-menu-button.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.navbar-menu-button.active span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* MOBILE DRAWER */
+
+.mobile-menu {
+    display: none;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 768px) {
+
+    .public-navbar {
+        padding: 8% 5%;
+    }
+
+    .navbar-container {
+        min-height: 40px;
+        flex-wrap: nowrap;
+        gap: 10px;
+    }
+
+    .navbar-brand img {
+        width: 120px;
+    }
+
+    .navbar-links {
+        display: none;
+    }
+
+    .navbar-actions {
+        margin-left: auto;
+        gap: 4px;
+    }
+
+    .navbar-login {
+        padding: 9px 8px;
+    }
+
+    .navbar-create {
+        display: none;
+    }
+
+    .navbar-menu-button {
+        display: flex;
+    }
+
+    .mobile-menu {
+        display: block;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 0 5%;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        background: rgba(255, 250, 255, 0.97);
+        backdrop-filter: blur(20px);
+        border-bottom: 1px solid transparent;
+        transition:
+            max-height 0.35s ease,
+            opacity 0.25s ease,
+            padding 0.3s ease;
+    }
+
+    .mobile-menu.open {
+        max-height: 300px;
+        opacity: 1;
+        padding: 18px 5% 22px;
+        border-bottom-color: #eadff3;
+        box-shadow: 0 15px 25px rgba(100, 70, 135, 0.08);
+    }
+
+    .mobile-menu-links {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .mobile-menu-links a {
+        padding: 13px 8px;
+        color: #685875;
+        font-size: 15px;
+        font-weight: 600;
+        text-decoration: none;
+        border-bottom: 1px solid #f0e8f5;
+    }
+
+    .mobile-menu-create {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 16px;
+        padding: 13px;
+        border-radius: 12px;
+        color: white;
+        background: linear-gradient(115deg, #8971e9, #bd73da);
+        font-size: 14px;
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+    .mobile-menu-create span {
+        font-size: 18px;
+    }
+}

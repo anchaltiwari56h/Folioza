@@ -1,0 +1,153 @@
+
+.resume-manager {
+    width: 100%;
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #e9e7ef;
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+.resume-manager-heading h2 {
+    margin: 0;
+    color: #292536;
+    font-size: 21px;
+    font-weight: 650;
+}
+
+.resume-manager-heading p {
+    margin: 7px 0 22px;
+    color: #898594;
+    font-size: 14px;
+}
+
+.resume-current {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    background: #f8f7fb;
+    border: 1px solid #eeebf3;
+    border-radius: 13px;
+}
+
+.resume-file-icon {
+    width: 44px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    background: #fcebed;
+    color: #c45d68;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.resume-file-details {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.resume-file-details strong {
+    overflow: hidden;
+    color: #373343;
+    font-size: 14px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.resume-file-details span {
+    color: #96919f;
+    font-size: 12px;
+}
+
+.resume-current a {
+    color: #7563a8;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.resume-current a:hover {
+    text-decoration: underline;
+}
+
+.resume-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 15px;
+    background: #faf9fc;
+    border: 1px dashed #dcd6e8;
+    border-radius: 13px;
+    text-align: center;
+}
+
+.resume-upload-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 12px;
+    background: #eeeafa;
+    color: #7968a8;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.resume-empty strong {
+    color: #393445;
+    font-size: 14px;
+}
+
+.resume-empty p {
+    margin: 6px 0 0;
+    color: #96919f;
+    font-size: 13px;
+}
+
+.resume-upload-button {
+    margin-top: 18px;
+    padding: 11px 19px;
+    background: #7968a8;
+    color: #fff;
+    border: none;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.resume-upload-button:hover {
+    background: #685793;
+}
+
+.resume-upload-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.resume-message {
+    margin: 12px 0 0;
+    font-size: 13px;
+}
+
+.resume-message.error {
+    color: #c44e5b;
+}
+
+.resume-message.success {
+    color: #36845b;
+}
+
+.resume-manager > small {
+    display: block;
+    margin-top: 13px;
+    color: #9994a1;
+    font-size: 12px;
+}

@@ -1,0 +1,791 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+/* =========================================
+   FOLIOZA — PORTFOLIO SHOWCASE
+========================================= */
+
+.showcase-section {
+    position: relative;
+    width: 100%;
+    padding: 110px 5% 90px;
+    overflow: hidden;
+
+    background: linear-gradient(
+        180deg,
+        #fdfaff,
+        #fffaff 55%,
+        #fff9f7
+    );
+
+    color: #302a38;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.showcase-heading {
+    max-width: 850px;
+    margin: 0 auto 85px;
+    text-align: center;
+}
+
+.showcase-eyebrow {
+    display: inline-block;
+    margin-bottom: 22px;
+
+    color: #a16bd1;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.showcase-heading h2 {
+    margin: 0;
+
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 5.5vw, 76px);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+.showcase-heading h2 span {
+    color: #a16bd1;
+    font-style: italic;
+}
+
+.showcase-heading p {
+    max-width: 550px;
+    margin: 24px auto 0;
+
+    color: #817887;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   ONE LARGE PANEL PER ROW
+========================================= */
+
+.showcase-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 42px;
+
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* =========================================
+   MAIN PANEL
+========================================= */
+
+.showcase-card {
+    --card-accent: #d77f65;
+    --card-text: #49352f;
+
+    position: relative;
+    isolation: isolate;
+
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+
+    grid-template-areas:
+        "top top"
+        "profile title"
+        "profile description"
+        "profile skills"
+        "bottom bottom";
+
+    column-gap: 65px;
+    row-gap: 16px;
+
+    width: 88%;
+    max-width: 1500px;
+    min-height: 510px;
+
+    padding: 42px 65px;
+
+    overflow: hidden;
+    border: 1px solid rgba(100, 80, 90, 0.09);
+    border-radius: 36px;
+
+    color: var(--card-text);
+    text-decoration: none;
+
+    box-shadow:
+        0 20px 60px rgba(65, 45, 65, 0.055),
+        inset 0 1px 0 rgba(255,255,255,0.8);
+
+    opacity: 0;
+    animation: panelEntrance 0.9s ease forwards;
+
+    transition:
+        transform 0.5s cubic-bezier(.2,.8,.2,1),
+        box-shadow 0.5s ease;
+}
+
+.showcase-card:nth-child(2) {
+    animation-delay: 0.18s;
+}
+
+.showcase-card:nth-child(3) {
+    animation-delay: 0.36s;
+}
+
+.showcase-card:hover {
+    transform: translateY(-9px);
+
+    box-shadow:
+        0 32px 80px rgba(65, 45, 65, 0.12),
+        inset 0 1px 0 rgba(255,255,255,0.9);
+}
+
+
+/* =========================================
+   HORIZONTAL PASTEL GRADIENT COLLECTION
+========================================= */
+
+.showcase-card.developer {
+    --card-accent: #78864e;
+    --card-text: #13170f;
+
+    background: linear-gradient(
+        90deg,
+        #dce5c3 0%,
+        #edf2df 48%,
+        #fbfdf5 100%
+    );
+}
+
+.showcase-card.designer {
+    --card-accent: #bd6484;
+    --card-text: #573447;
+
+    background: linear-gradient(
+        90deg,
+        #f0cbd9 0%,
+        #f8e5eb 48%,
+        #fff9fb 100%
+    );
+}
+
+.showcase-card.student {
+    --card-accent: #548b70;
+    --card-text: #304c3c;
+
+    background: linear-gradient(
+        90deg,
+        #c9e2d0 0%,
+        #e5f1e5 48%,
+        #f9fcf7 100%
+    );
+}
+
+.showcase-card.creator {
+    --card-accent: #a48236;
+    --card-text: #514324;
+
+    background: linear-gradient(
+        90deg,
+        #f0dfa9 0%,
+        #f8edcd 48%,
+        #fffdf5 100%
+    );
+}
+
+.showcase-card.photographer {
+    --card-accent: #5484ad;
+    --card-text: #30475e;
+
+    background: linear-gradient(
+        90deg,
+        #c9dfef 0%,
+        #e5f0f8 48%,
+        #f9fcff 100%
+    );
+}
+
+.showcase-card.freelancer {
+    --card-accent: #478d89;
+    --card-text: #021615;
+
+    background: linear-gradient(
+        90deg,
+        #c5e5df 0%,
+        #e3f2ef 48%,
+        #f8fcfb 100%
+    );
+}
+
+.showcase-card.other {
+    --card-accent: #618798;
+    --card-text: #b9569b;
+
+    background: linear-gradient(
+        90deg,
+        #d9e8f8 0%,
+        #e2edf3 48%,
+        #f6fdfd 100%
+    );
+}
+
+
+/* =========================================
+   FLOATING PEBBLES
+========================================= */
+
+.showcase-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(circle, #ffffff 3px, transparent 4px),
+        radial-gradient(circle, var(--card-accent) 2px, transparent 4px),
+        radial-gradient(circle, rgba(255,255,255,.95) 5px, transparent 7px),
+        radial-gradient(circle, rgba(255,255,255,.8) 2px, transparent 4px),
+        radial-gradient(circle, var(--card-accent) 3px, transparent 5px),
+        radial-gradient(circle, rgba(255,255,255,.9) 2px, transparent 4px);
+
+    background-size:
+        230px 190px,
+        280px 230px,
+        350px 270px,
+        190px 250px,
+        320px 200px,
+        250px 300px;
+
+    background-position:
+        12% 20%,
+        75% 25%,
+        92% 70%,
+        42% 85%,
+        65% 60%,
+        25% 55%;
+
+    background-repeat: no-repeat;
+
+    opacity: 0.65;
+    animation: pebbleDrift 9s ease-in-out infinite alternate;
+}
+
+/* Soft ambient light */
+
+.showcase-card::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    width: 350px;
+    height: 350px;
+
+    top: -130px;
+    right: -80px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(255,255,255,.75),
+        rgba(255,255,255,.15) 45%,
+        transparent 72%
+    );
+
+    filter: blur(12px);
+
+    pointer-events: none;
+
+    animation: ambientGlow 7s ease-in-out infinite alternate;
+}
+
+@keyframes pebbleDrift {
+    from {
+        transform: translate(0, 0);
+        opacity: .4;
+    }
+
+    to {
+        transform: translate(-12px, -18px);
+        opacity: .9;
+    }
+}
+
+@keyframes ambientGlow {
+    from {
+        transform: translate(0, 0) scale(.85);
+    }
+
+    to {
+        transform: translate(-35px, 25px) scale(1.2);
+    }
+}
+
+/* =========================================
+   BRAND HEADER
+========================================= */
+
+.showcase-card-top {
+    grid-area: top;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+    z-index: 2;
+}
+
+.showcase-card-brand {
+    color: var(--card-text);
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+}
+
+.showcase-card-brand::first-letter {
+    color: var(--card-accent);
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-style: italic;
+}
+
+.showcase-card-brand span {
+    color: var(--card-accent);
+}
+
+.showcase-card-number {
+    color: var(--card-accent);
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* =========================================
+   LARGE PROFILE IMAGE
+========================================= */
+
+.showcase-profile {
+    grid-area: profile;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.showcase-avatar {
+    display: grid;
+
+    width: 300px;
+    height: 320px;
+    flex-shrink: 0;
+
+    place-items: center;
+    overflow: hidden;
+
+    border: none;
+    border-radius: 25px;
+
+    background: rgba(255,255,255,.35);
+    color: var(--card-accent);
+
+    font-family: 'Playfair Display', serif;
+    font-size: 80px;
+
+    box-shadow: 0 20px 45px rgba(60,40,50,.1);
+
+    transition:
+        transform .55s ease,
+        box-shadow .55s ease;
+}
+
+.showcase-avatar img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    border: none;
+    border-radius: inherit;
+}
+
+.showcase-card:hover .showcase-avatar {
+    transform: scale(1.035) rotate(-1deg);
+    box-shadow: 0 25px 55px rgba(60,40,50,.16);
+}
+
+.showcase-role {
+    color: var(--card-accent);
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* =========================================
+   PORTFOLIO TITLE
+========================================= */
+
+.showcase-card h3 {
+    grid-area: title;
+    align-self: end;
+
+    margin: 0;
+
+    color: var(--card-text);
+
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 5vw, 76px);
+    font-weight: 500;
+    font-style: italic;
+
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+
+    overflow-wrap: anywhere;
+}
+
+.showcase-card h3 span {
+    color: var(--card-accent);
+    font-weight: 600;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.showcase-description {
+    grid-area: description;
+
+    max-width: 850px;
+    margin: 0;
+
+    color: var(--card-text);
+    opacity: .78;
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.9;
+}
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.showcase-skills {
+    grid-area: skills;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-self: start;
+    gap: 12px;
+
+    margin-top: 12px;
+}
+
+.showcase-skills span {
+    padding: 10px 17px;
+
+    border: 1px solid rgba(255,255,255,.65);
+    border-radius: 30px;
+
+    background: rgba(255,255,255,.45);
+    color: var(--card-accent);
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+
+    transition:
+        transform .3s ease,
+        background .3s ease;
+}
+
+.showcase-skills span:hover {
+    transform: translateY(-4px);
+    background: rgba(255,255,255,.85);
+}
+
+/* =========================================
+   CARD FOOTER
+========================================= */
+
+.showcase-card-bottom {
+    grid-area: bottom;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+    margin-top: 22px;
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(80,60,70,.13);
+
+    color: var(--card-text);
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.showcase-card-bottom span:last-child {
+    display: grid;
+
+    width: 48px;
+    height: 48px;
+
+    place-items: center;
+    border-radius: 50%;
+
+    background: var(--card-accent);
+    color: white;
+
+    font-size: 22px;
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease;
+}
+
+.showcase-card:hover .showcase-card-bottom span:last-child {
+    transform: rotate(45deg);
+
+    box-shadow: 0 8px 22px rgba(50,30,50,.2);
+}
+
+/* =========================================
+   ENTRANCE ANIMATION
+========================================= */
+
+@keyframes panelEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(45px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   SECTION FOOTER
+========================================= */
+
+.showcase-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    width: 88%;
+    max-width: 1500px;
+
+    margin: 55px auto 0;
+    padding-top: 28px;
+
+    border-top: 1px solid rgba(130,100,150,.15);
+}
+
+.showcase-footer > span {
+    color: #93899f;
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.showcase-footer a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #9563c7;
+
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.showcase-footer a span {
+    transition: transform .3s ease;
+}
+
+.showcase-footer a:hover span {
+    transform: translate(4px, -4px);
+}
+
+/* =========================================
+   LOADING / EMPTY STATE
+========================================= */
+
+.showcase-message {
+    padding: 50px 20px;
+
+    color: #887b98;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+    .showcase-card {
+        width: 94%;
+
+        grid-template-columns: 240px minmax(0, 1fr);
+
+        column-gap: 35px;
+        min-height: 440px;
+
+        padding: 35px;
+    }
+
+    .showcase-avatar {
+        width: 225px;
+        height: 250px;
+    }
+
+    .showcase-card h3 {
+        font-size: 48px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+    .showcase-section {
+        padding: 70px 16px;
+    }
+
+    .showcase-heading {
+        margin-bottom: 45px;
+    }
+
+    .showcase-heading h2 {
+        font-size: 40px;
+        letter-spacing: -1px;
+    }
+
+    .showcase-heading p {
+        font-size: 14px;
+    }
+
+    .showcase-grid {
+        gap: 25px;
+    }
+
+    .showcase-card {
+        width: 100%;
+        min-height: auto;
+
+        grid-template-columns: 1fr;
+
+        grid-template-areas:
+            "top"
+            "profile"
+            "title"
+            "description"
+            "skills"
+            "bottom";
+
+        gap: 18px;
+
+        padding: 25px;
+        border-radius: 25px;
+    }
+
+    .showcase-profile {
+        flex-direction: row;
+        align-items: center;
+        gap: 18px;
+        margin-top: 12px;
+    }
+
+    .showcase-avatar {
+        width: 135px;
+        height: 145px;
+        border-radius: 19px;
+
+        font-size: 42px;
+    }
+
+    .showcase-card h3 {
+        font-size: 42px;
+        letter-spacing: -1px;
+    }
+
+    .showcase-description {
+        font-size: 14px;
+    }
+
+    .showcase-skills {
+        gap: 8px;
+    }
+
+    .showcase-skills span {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
+    .showcase-card-bottom {
+        margin-top: 10px;
+    }
+
+    .showcase-footer {
+        width: 100%;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .showcase-card {
+        opacity: 1;
+        animation: none;
+        transition: none;
+    }
+
+    .showcase-card::before,
+    .showcase-card::after {
+        animation: none;
+    }
+
+    .showcase-avatar,
+    .showcase-card-bottom span:last-child,
+    .showcase-footer a span {
+        transition: none;
+    }
+}

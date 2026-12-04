@@ -1,0 +1,481 @@
+
+/* =================================
+   FOLIOZA — HERO SECTION
+================================= */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    min-height: 76vh;
+    padding: 90px 6% 70px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            ellipse at 12% 20%,
+            rgba(195, 174, 255, 0.48),
+            transparent 36%
+        ),
+        radial-gradient(
+            ellipse at 88% 24%,
+            rgba(255, 190, 231, 0.42),
+            transparent 34%
+        ),
+        radial-gradient(
+            ellipse at 50% 100%,
+            rgba(225, 211, 255, 0.48),
+            transparent 45%
+        ),
+        linear-gradient(135deg, #fcf9ff, #fff8fc 60%, #f8f3ff);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+/* =================================
+   GLASS BADGE
+================================= */
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    margin-bottom: 30px;
+    padding: 11px 19px;
+
+    color: #8061b5;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 50px;
+
+    box-shadow:
+        0 8px 25px rgba(133, 99, 174, 0.08),
+        inset 0 1px 1px rgba(255, 255, 255, 0.95);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.hero-badge span {
+    color: #c17be4;
+    font-size: 1.05rem;
+}
+
+/* =================================
+   HEADLINE — TWO LINES
+================================= */
+
+.hero-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+    max-width: 1150px;
+    margin: 0 auto 27px;
+
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    font-size: clamp(3rem, 6.3vw, 5.6rem);
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -2.8px;
+}
+
+.hero-title-line {
+    display: block;
+    color: #352744;
+}
+
+.hero-title-gradient {
+    background: linear-gradient(
+        100deg,
+        #806be7 0%,
+        #ae6bda 48%,
+        #e28bc8 100%
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+/* =================================
+   DESCRIPTION
+================================= */
+
+.hero-description {
+    max-width: 660px;
+    margin: 0 auto;
+
+    color: #766a85;
+    font-size: clamp(1rem, 1.5vw, 1.13rem);
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    margin-top: 35px;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+    min-height: 55px;
+    padding: 0 26px;
+    box-sizing: border-box;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    border-radius: 15px;
+
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+}
+
+.hero-primary-btn {
+    color: #fff;
+    background: linear-gradient(115deg, #8971e9, #bd73da);
+
+    box-shadow:
+        0 9px 24px rgba(145, 104, 216, 0.24),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.hero-primary-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(145, 104, 216, 0.34);
+}
+
+.hero-primary-btn span {
+    font-size: 1.2rem;
+}
+
+.hero-secondary-btn {
+    color: #70558e;
+    background: rgba(255, 255, 255, 0.58);
+    border: 1px solid rgba(191, 168, 222, 0.5);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    box-shadow: 0 6px 22px rgba(118, 85, 155, 0.06);
+}
+
+.hero-secondary-btn:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 12px 25px rgba(118, 85, 155, 0.12);
+}
+
+/* =================================
+   BOTTOM BRAND LINE
+================================= */
+
+.hero-note {
+    margin-top: 38px;
+
+    color: #a092b4;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+}
+
+/* =================================
+   FLOATING GLASS ORBS
+================================= */
+
+.hero-orb {
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.9),
+        rgba(200, 178, 255, 0.3) 48%,
+        rgba(249, 178, 226, 0.52)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    box-shadow:
+        inset 5px 5px 17px rgba(255, 255, 255, 0.9),
+        inset -5px -5px 18px rgba(181, 133, 225, 0.13),
+        0 15px 40px rgba(143, 106, 199, 0.15);
+
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+
+    animation: orb-float 8s ease-in-out infinite;
+}
+
+.hero-orb-one {
+    width: 115px;
+    height: 115px;
+    top: 17%;
+    left: 9%;
+
+    border-radius: 35% 65% 58% 42% / 42% 43% 57% 58%;
+    transform: rotate(-25deg);
+}
+
+.hero-orb-two {
+    width: 78px;
+    height: 78px;
+    right: 11%;
+    bottom: 16%;
+
+    border-radius: 55% 45% 40% 60% / 45% 60% 40% 55%;
+    animation-delay: -4s;
+}
+
+/* =================================
+   FLOATING SPARKLES
+================================= */
+
+.hero-sparkle {
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+
+    background: linear-gradient(
+        135deg,
+        #8a77ef,
+        #ce78df 60%,
+        #f0a2dd
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(
+        0 5px 10px rgba(165, 112, 222, 0.25)
+    );
+
+    animation: sparkle-float 6s ease-in-out infinite;
+}
+
+.sparkle-one {
+    top: 18%;
+    right: 23%;
+    font-size: 3.7rem;
+}
+
+.sparkle-two {
+    top: 32%;
+    left: 18%;
+    font-size: 2.7rem;
+    animation-delay: -2s;
+}
+
+.sparkle-three {
+    right: 17%;
+    bottom: 27%;
+    font-size: 2.4rem;
+    animation-delay: -3.5s;
+}
+
+/* =================================
+   ANIMATIONS
+================================= */
+
+@keyframes orb-float {
+    0%, 100% {
+        translate: 0 0;
+        rotate: 0deg;
+    }
+
+    50% {
+        translate: 0 -22px;
+        rotate: 8deg;
+    }
+}
+
+@keyframes sparkle-float {
+    0%, 100% {
+        translate: 0 0;
+        rotate: 0deg;
+        scale: 1;
+    }
+
+    50% {
+        translate: 0 -16px;
+        rotate: 12deg;
+        scale: 1.1;
+    }
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 70vh;
+        padding: 80px 5% 65px;
+    }
+
+    .hero-title {
+        font-size: clamp(2.5rem, 7.5vw, 4rem);
+        letter-spacing: -1.7px;
+    }
+
+    .hero-orb-one {
+        width: 75px;
+        height: 75px;
+        left: 3%;
+    }
+
+    .hero-orb-two {
+        width: 55px;
+        height: 55px;
+        right: 4%;
+    }
+
+    .sparkle-one {
+        right: 7%;
+        font-size: 2.5rem;
+    }
+
+    .sparkle-two {
+        left: 5%;
+        font-size: 2rem;
+    }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 480px) {
+    .hero {
+        min-height: auto;
+        padding: 72px 6% 60px;
+    }
+
+    .hero-badge {
+        padding: 9px 12px;
+        margin-bottom: 24px;
+
+        font-size: 0.61rem;
+        letter-spacing: 0.6px;
+    }
+
+    .hero-title {
+        gap: 7px;
+        font-size: clamp(2.05rem, 9vw, 2.75rem);
+        line-height: 1.14;
+        letter-spacing: -1.2px;
+    }
+
+    .hero-description {
+        font-size: 0.94rem;
+        line-height: 1.8;
+    }
+
+    .desktop-break {
+        display: none;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        margin-top: 28px;
+    }
+
+    .hero-primary-btn,
+    .hero-secondary-btn {
+        width: 100%;
+        min-height: 52px;
+    }
+
+    .hero-note {
+        margin-top: 29px;
+        font-size: 0.57rem;
+        letter-spacing: 1.1px;
+    }
+
+    .hero-orb-one {
+        width: 60px;
+        height: 60px;
+        top: 9%;
+        left: -20px;
+    }
+
+    .hero-orb-two {
+        width: 50px;
+        height: 50px;
+        right: -14px;
+        bottom: 9%;
+    }
+
+    .sparkle-one {
+        top: 12%;
+        right: 5%;
+        font-size: 2rem;
+    }
+
+    .sparkle-two {
+        top: 36%;
+        left: 3%;
+        font-size: 1.5rem;
+    }
+
+    .sparkle-three {
+        right: 4%;
+        bottom: 26%;
+        font-size: 1.6rem;
+    }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-orb,
+    .hero-sparkle {
+        animation: none;
+    }
+
+    .hero-primary-btn,
+    .hero-secondary-btn {
+        transition: none;
+    }
+}

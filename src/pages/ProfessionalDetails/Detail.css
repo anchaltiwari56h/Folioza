@@ -1,0 +1,73 @@
+.professional-details {
+    width: 100%;
+    padding: 30px;
+}
+
+.professional-header {
+    margin-bottom: 30px;
+}
+
+.professional-header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.professional-header p {
+    color: #888;
+    font-size: 14px;
+}
+
+.professional-tabs {
+    display: flex;
+    gap: 15px;
+    border-bottom: 1px solid #e8e8e8;
+    margin-bottom: 25px;
+}
+
+.professional-tabs button {
+    background: none;
+    border: none;
+    padding: 12px 18px;
+    cursor: pointer;
+    color: #888;
+    font-size: 15px;
+    border-bottom: 2px solid transparent;
+}
+
+.professional-tabs button.active {
+    color: #7257c7;
+    border-bottom-color: #7257c7;
+    font-weight: 600;
+}
+
+.professional-content {
+    padding: 20px 0;
+}
+.professional-portfolio-select {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 350px;
+    margin-bottom: 25px;
+}
+
+.professional-portfolio-select label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.professional-portfolio-select select {
+    padding: 12px;
+    border: 1px solid #ddd8e9;
+    border-radius: 8px;
+    background: white;
+    font: inherit;
+}
+
+.professional-error {
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    color: #b42318;
+    background: #fff0ee;
+    border-radius: 8px;
+}
