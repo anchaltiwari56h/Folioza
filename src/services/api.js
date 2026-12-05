@@ -121,6 +121,10 @@ export const getPublicPortfolioUsername = async (username, portfolioId) => {
     );
 };
 
+export const getPublicPortfolios = async () => {
+    return apiRequest("/portfolios");
+};
+
 export const updatePortfolio = async (portfolioId, portfolioData) => {
     return apiRequest(`/portfolios/${portfolioId}`, {
         method: "PUT",

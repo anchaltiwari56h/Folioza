@@ -1,31 +1,28 @@
 
 import "../ui/portfolioShowcase.css";
 import { useEffect, useState } from "react";
-
+import { getPublicPortfolios } from "../../services/api";
 
 function PortfolioShowcase() {
     const [portfolios, setPortfolios] = useState([]);
 
-        useEffect(() => {
-            const fetchPortfolios = async () => {
-                try {
-                    const response = await fetch("http://localhost:5000/api/portfolios");
-                    const data = await response.json();
+    useEffect(() => {
+    const fetchPortfolios = async () => {
+        try {
+            const data = await getPublicPortfolios();
 
-                    if (response.ok) {
-                        setPortfolios(
-                            (data.portfolios || [])
-                                .filter((portfolio) => portfolio.isPublic)
-                                .slice(0, 3)
-                        );
-                    }
-                } catch (error) {
-                    console.error("Failed to load featured portfolios:", error);
-                }
-            };
+            setPortfolios(
+                (data.portfolios || [])
+                    .filter((portfolio) => portfolio.isPublic)
+                    .slice(0, 3)
+            );
+        } catch (error) {
+            console.error("Failed to load featured portfolios:", error);
+        }
+    };
 
-            fetchPortfolios();
-        }, []);
+    fetchPortfolios();
+}, []);
 
     return (
         <section className="showcase-section" id="explore">
