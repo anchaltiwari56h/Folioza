@@ -1,11 +1,27 @@
+
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import "./navbar.css";
 import foliozaLogo from "./folioza-logo.png";
 
 function PublicNavbar() {
     const [menuOpen, setMenuOpen] = useState(false);
+    const [isLoggedIn, setIsLoggedIn] = useState(
+        Boolean(localStorage.getItem("token"))
+    );
+
+    const navigate = useNavigate();
 
     const closeMenu = () => setMenuOpen(false);
+
+    const handleLogout = () => {
+        localStorage.removeItem("token");
+        localStorage.removeItem("user");
+
+        setIsLoggedIn(false);
+        closeMenu();
+        navigate("/");
+    };
 
     return (
         <header className="public-navbar">
@@ -22,13 +38,33 @@ function PublicNavbar() {
                 </nav>
 
                 <div className="navbar-actions">
-                    <a href="/login" className="navbar-login">
-                        Login
-                    </a>
+                    {isLoggedIn ? (
+                        <>
+                            <button
+                                className="navbar-login"
+                                onClick={() => navigate("/dashboard")}
+                            >
+                                Dashboard
+                            </button>
 
-                    <a href="/signup" className="navbar-create">
-                        Create Portfolio
-                    </a>
+                            <button
+                                className="navbar-create"
+                                onClick={handleLogout}
+                            >
+                                Logout
+                            </button>
+                        </>
+                    ) : (
+                        <>
+                            <a href="/login" className="navbar-login">
+                                Login
+                            </a>
+
+                            <a href="/signup" className="navbar-create">
+                                Create Portfolio
+                            </a>
+                        </>
+                    )}
                 </div>
 
                 <button
@@ -51,14 +87,42 @@ function PublicNavbar() {
                     <a href="#ai" onClick={closeMenu}>AI</a>
                 </nav>
 
-                <a
-                    href="/signup"
-                    className="mobile-menu-create"
-                    onClick={closeMenu}
-                >
-                    Create Portfolio
-                    <span>↗</span>
-                </a>
+                {isLoggedIn ? (
+                    <>
+                        <a
+                            href="/dashboard"
+                            className="mobile-menu-create"
+                            onClick={closeMenu}
+                        >
+                            Dashboard <span>↗</span>
+                        </a>
+
+                        <button
+                            className="mobile-menu-create"
+                            onClick={handleLogout}
+                        >
+                            Logout
+                        </button>
+                    </>
+                ) : (
+                    <>
+                        <a
+                            href="/login"
+                            className="mobile-menu-create"
+                            onClick={closeMenu}
+                        >
+                            Login <span>↗</span>
+                        </a>
+
+                        <a
+                            href="/signup"
+                            className="mobile-menu-create"
+                            onClick={closeMenu}
+                        >
+                            Create Portfolio <span>↗</span>
+                        </a>
+                    </>
+                )}
             </div>
         </header>
     );

@@ -322,3 +322,27 @@
         font-size: 18px;
     }
 }
+
+/* Dashboard Button */
+.navbar-login {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 22px;
+    border: 1px solid rgba(130, 110, 180, 0.25);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.65);
+    color: #51436f;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.navbar-login:hover {
+    background: #f1edfa;
+    border-color: #a99acb;
+    color: #7259a5;
+    transform: translateY(-2px);
+}
