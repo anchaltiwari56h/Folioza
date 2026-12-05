@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { getPublicPortfolioUsername } from "../../services/api";
-import "./projects.css";
+import "./Projects.css";
 
 function Projects() {
     const { username, portfolioId } = useParams();
