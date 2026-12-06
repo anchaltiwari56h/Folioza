@@ -31,9 +31,9 @@ function Explore() {
                 setLoading(true);
                 setError("");
 
-                const response = await fetch(
-                    "http://localhost:5000/api/portfolios"
-                );
+               const response = await fetch(
+    `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/portfolios`
+);
 
                 if (!response.ok) {
                     throw new Error("Could not load portfolios.");
